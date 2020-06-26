@@ -43,7 +43,7 @@
 ![](https://github.com/nikolozdz/ICP6/blob/master/Documentation/Elbow%20method%20PCA%20%20NOT%20scaled%20data.png?raw=true)
 
 
-# **Summary **
+# **Summary**
 
 ### Clustering is very important to divide data with similar groups. Kmeans helps us to do that and the elbow method helps us to determine number of clusters, as shown in the plots we can easily choose elbow points to cluster the data. 
 
