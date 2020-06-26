@@ -1,6 +1,7 @@
 # **ICP 6 - Clustering, Kmeans, scaling and PCA**
 
-## **In this ICP I had to cluster data using Kmeans algorithm and PCA with scaling & not scaling. **
+## **In this ICP I had to cluster data using Kmeans algorithm and PCA with scaling & not scaling.**
+## [Code for this task](https://github.com/nikolozdz/ICP6/blob/master/Source/Kmeans.py)
 
 
 ***
